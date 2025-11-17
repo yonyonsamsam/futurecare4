@@ -1,0 +1,117 @@
+/* ======== GLOBAL ======== */
+body {
+    font-family: Segoe UI Black;
+    background: #dff1ff;     
+    padding: 20px;
+    margin: 0;
+    color: #333;
+}
+
+/* ======== TOMBOL KEMBALI ======= */
+.tombolkembali {
+    background-color: #6a98af;
+    color: white;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: Segoe UI Black;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    margin: 20px;
+}
+
+.tombolkembali:hover {
+    background-color: #83b7c8; /*saat cursor mendekati tombol, tombol akan berubah warna*/
+    transform: scale(1.05);
+}
+
+/* Judul halaman */
+h1 {
+    text-align: center;
+    color: #0a5796;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+/* ======== CONTAINER PROMO ======== */
+.promo-section {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+/* judul paket pemeriksaan */
+.promo-section h2 {
+    background: linear-gradient(90deg, #6a98af, #81b8d3);
+    color: white;
+    display: inline-block;
+    padding: 10px 25px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+/* Subjudul paket*/
+.subtitle {
+    margin-bottom: 20px;
+    font-size: 14px;
+    color: #195c92;
+}
+
+/* ======== Paket Box ======== */
+.paket {
+    background: #eef7ff;
+    padding: 18px;
+    border-radius: 12px;
+    margin-top: 18px;
+    border: 1px solid #cfe6ff;
+    box-shadow: 0 2px 6px rgba(0, 80, 160, 0.06);
+}
+
+.paket h3 {
+    margin: 0;
+    color: #0d6efd;
+    font-size: 17px;
+}
+
+/* Harga */
+.harga {
+    margin-top: 8px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #084b8a;
+}
+
+/* List */
+ul {
+    margin-top: 8px;
+    padding-left: 20px;
+}
+
+/* Tambahan */
+.tambahan {
+    margin-top: 15px;
+    background: #fff6dd;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ffe9b3;
+}
+
+.tambahan strong {
+    font-size: 15px;
+}
+
+
+/*======== COPYRIGHT =======*/
+.footer {
+    text-align: center;
+    font-size: 14px;
+    color: #6a98af;
+    padding: 20px 0;
+    margin-top: 40px;
+    font-family: Segoe UI, sans-serif;
+}

@@ -1,0 +1,45 @@
+body {
+    background: #e9f0f6;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.kotak {
+    background: white;
+    padding: 20px;
+    width: 300px;
+    margin: auto;
+    border-radius: 10px;
+}
+
+h2 {
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input, select, textarea {
+    width: 100%;
+    margin-top: 5px;
+    padding: 5px;
+    border: 1px solid #2b8cff;
+    border-radius: 5px;
+}
+
+textarea {
+    height: 60px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #2b8cff;
+    color: white;
+    border: none;
+    margin-top: 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Future Care Hospital</title>
+    <link rel="stylesheet" href="styleappointment.css">
+</head>
+<body>
+
+
+    <div class="kotak">
+        <h2>Future Care Hospital</h2>
+
+        <label>Nama Pasien:</label>
+        <input type="text" id="nama">
+
+        <label>Nomor HP:</label>
+        <input type="text" id="hp">
+
+        <label>Pilih Poli:</label>
+        <select id="poli">
+            <option value="Umum">Poliklinik Umum</option>
+            <option value="Gigi">Poliklinik Gigi</option>
+            <option value="Anak">Poliklinik Anak</option>
+        </select>
+
+        <label>Tanggal Kunjungan:</label>
+        <input type="date" id="tgl">
+
+        <label>Keluhan:</label>
+        <textarea id="keluhan"></textarea>
+
+        <button onclick="Booking()">Booking</button>
+    </div>
+
+    <script>
+        function Booking(){
+            let nama = document.getElementById("nama").value;
+            let hp = document.getElementById("hp").value;
+            let poli = document.getElementById("poli").value;
+            let tgl = document.getElementById("tgl").value;
+            let keluhan = document.getElementById("keluhan").value;
+
+            if (nama == "" || hp == "" || tgl == "") {
+                alert("Wajib mengisi Nama, Nomor HP, dan Tanggal!");
+                return;
+            }
+
+            alert(
+                "Booking Berhasil!\n\n" +
+                "Nama: " + nama + "\n" +
+                "Nomor HP: " + hp + "\n" +
+                "Poli: " + poli + "\n" +
+                "Tanggal: " + tgl + "\n" +
+                "Keluhan: " + (keluhan || "-")
+            );
+        }
+    </script>
+
+     <button class="tombolkembali" onclick="history.back()">← Kembali</button> <!-- tombol untuk kembali ke menu utama--> 
+
+
+</body>
+
+
+<footer class="footer"> <!-- copyright-->
+    © 2025 Website ini dibuat oleh Clara Clarissa Angelique Cahyadi (05),
+    Aurelia Yaory (03), dan Yonas Samuel Putra (34) — 
+    Kelas XI.2 SMA Tarakanita GS — Untuk keperluan tugas TIK.
+</footer>
+
+</html>

@@ -1,0 +1,85 @@
+body {
+    background: #e9f0f6;
+    font-family: Segoe UI, Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+/* ======== Tombol kembali ======== */
+.tombolkembali {
+    background-color: #6a98af;
+    color: white;
+    padding: 10px 22px;
+    font-size: 16px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-family: Segoe UI Black;
+    transition: 0.3s ease;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+    margin-bottom: 20px;
+}
+
+.tombolkembali:hover {
+    background-color: #83b7c8;
+    transform: scale(1.05);
+}
+
+/* ======== kotak utama ========*/
+.kontainer {
+    background: #ffffff;
+    width: 80%;
+    max-width: 700px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 6px 15px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+h1 {
+    font-family: Segoe UI Black;
+    color: #6a98af;
+}
+
+.subjudul {
+    color: #5e7f93;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+/* Kotak informasi */
+.kotak-info {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.item {
+    background: #f5fbff;
+    border: 2px solid #6a98af;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: left;
+}
+
+.item h3 {
+    color: #6a98af;
+    margin-bottom: 5px;
+    font-family: Segoe UI Black;
+}
+
+.item p {
+    margin: 3px 0;
+    font-size: 15px;
+}
+
+/*======== COPYRIGHT =======*/
+.footer {
+    text-align: center;
+    font-size: 14px;
+    color: #6a98af;
+    padding: 20px 0;
+    margin-top: 40px;
+    font-family: Segoe UI, sans-serif;
+}

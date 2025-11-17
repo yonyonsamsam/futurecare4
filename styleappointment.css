@@ -1,0 +1,101 @@
+/* ====== GLOBAL ====== */
+body {
+    background: #e9f0f6;
+    font-family: Segoe UI, Arial, sans-serif;
+    padding: 20px;
+    margin: 0;
+}
+
+/* ====== KOTAK FORM ====== */
+.kotak {
+    background: #ffffff;
+    padding: 25px;
+    width: 350px;
+    margin: 40px auto;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+/* Judul */
+h2 {
+    text-align: center;
+    color: #6a98af;
+    font-family: Segoe UI Black;
+    margin-bottom: 15px;
+}
+
+/* Label */
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+    color: #6a98af;
+}
+
+/* Input, Select, Textarea */
+input, select, textarea {
+    width: 100%;
+    margin-top: 6px;
+    padding: 10px;
+    border: 2px solid #6a98af;
+    border-radius: 10px;
+    font-size: 14px;
+    background: #f5fbff;
+    box-sizing: border-box;
+}
+
+textarea {
+    height: 70px;
+    resize: none;
+}
+
+/* Tombol submit */
+button {
+    width: 100%;
+    padding: 12px;
+    background: #6a98af;
+    color: white;
+    border: none;
+    margin-top: 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #83b7c8;
+    transform: scale(1.03);
+}
+
+/* ====== TOMBOL KEMBALI ====== */
+.tombolkembali {
+    background-color: #6a98af;
+    color: white;
+    padding: 10px 22px;
+    font-size: 16px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-family: Segoe UI Black;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    margin: 10px auto 20px auto;
+    display: block;
+}
+
+.tombolkembali:hover {
+    background-color: #83b7c8;
+    transform: scale(1.05);
+}
+
+/*======== COPYRIGHT =======*/
+.footer {
+    text-align: center;
+    font-size: 14px;
+    color: #6a98af;
+    padding: 20px 0;
+    margin-top: 40px;
+    font-family: Segoe UI, sans-serif;
+} 

@@ -1,0 +1,353 @@
+html{
+ 	scroll-behavior: smooth;
+}
+
+ 	*{
+ 		padding: 3px;
+    	margin: 4px;
+ 		box-sizing: border-box;
+ 	}
+
+/* ======== WARNA BG WEBSITE ======== */
+
+ 	body{
+ 		background-color: ghostwhite;
+	}
+
+
+/* ======== NAVIGASI ======== */
+		.halamanlogo{
+			display: flex;
+			align-items: center;
+		}
+
+		.halamanlogo img{
+
+			width: 70px;
+			height: 70px;
+		}
+
+		.halamanlogo h7{
+			font-family: Segoe UI Black;
+			color: floralwhite;
+		}
+
+		nav ul{
+			display: flex;
+			list-style: none;
+			gap: 10px;
+			font-family: Artifakt Element Heavy;
+			font-size: 15px;
+		}
+
+		nav ul li a{
+			text-decoration: none;
+			color: floralwhite;
+		}
+
+		nav ul li a:hover{
+			color: darkblue;
+		} /*saat cursor mendekati tulisan akan berubah warna menjadi biru gelap*/
+
+		.halaman-navigasi{
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+			background-color: skyblue;
+			position: sticky; 
+			top: 0px;
+			z-index: 5;
+		}
+
+/* ======== BERANDA ======== */
+
+		.beranda {
+			position: relative;
+
+		}
+
+		.dropdown-beranda{
+			display:none;
+			position: absolute;
+			top: 100%;
+			left: 0;
+			background-color: skyblue;
+			box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.7);
+			padding: 3px;
+			z-index: 100;
+			min-width: 200px;
+			border-radius: 8px;
+		}
+
+		.navigasi ul li:hover .dropdown-beranda{
+			display: block;
+		}
+
+		.dropdown-beranda li{
+			padding: 15px;
+			margin: 15px;
+		}
+
+		.arrow{
+			font-size: 1em;
+			margin-left: 5px;
+			display: inline-block;
+			transition: transform 0.3s ease;
+		}
+
+		.beranda:hover .arrow {
+	    transform: rotate(180deg);
+		} /*saat cursor mendekati tulisan panah akan berputar 180 derajat*/
+
+		.dropdown-beranda:hover {
+    display: block;
+}
+
+
+/* ======== GAMBAR BERGERAK ======== */
+.slide-gambar{
+			width: 100%;
+			height: 550px;
+			background-image: url("img1.jpg");
+			background-size: cover;
+			background-position: center;
+			animation: slide 20s infinite;
+
+		}
+
+	@keyframes slide{
+		0% {
+			background-image: url("img1.jpg");
+		}
+		33% {
+			background-image: url("img2.jpg");
+		}
+		75% {
+			background-image: url("img3.jpg");
+		}
+		100% {
+			background-image: url("img4.jpg");
+		}
+	}
+
+/* ======== TENTANG KAMI ======== */
+
+.tentang-kami {
+	background: #dff3ff;
+    padding: 80px 0;
+    position: relative;
+    z-index: 4;
+}
+
+/* Layout tulisan + gambar */
+.container-tentang {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+/* kotak untuk tulisan tentang kami */
+.card-tentang {
+    background: white;
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+    width: 60%;
+    position: relative;
+}
+
+/* kotak bertuliskan "tentang kami" */
+.header-tentang {
+	background: linear-gradient(90deg, #6a98af, #81b8d3);
+	padding: 15px 30px;
+	color: white;
+	font-size: 22px;
+	font-family: Segoe UI Black;
+	font-weight: bold;
+	border-radius: 30px;
+	display: inline-block;
+	position: absolute;
+	top: -25px;
+}
+
+/* Paragraf tentang kami */
+.card-tentang p {
+	font-size: 17px;
+	font-family: Segoe UI Black;
+	text-align: justify;
+	line-height: 1.7;
+	color: #444;
+	margin-top: 25px;
+}
+
+/* gambar tentang kami */
+.gambar-tentang img {
+	width: 450px;
+	border-radius: 20px;
+	box-shadow: 0 15px 25px rgba(0,0,0,0.15);
+	object-fit: cover;
+}
+
+
+
+/* ======== MAKNA LOGO ======== */
+
+		.halamansatu {
+		    background-color: #d9f0ff; 
+		    padding: 40px 0;
+		    display: flex;
+		    justify-content: center;
+		    align-items: center;
+		}
+
+		.halamansatu .page1 {
+		    width: 35%;
+		    display: flex;
+		    justify-content: center;
+		    align-items: center;
+		}
+
+		.halamansatu .page1 img {
+		    width: 450px;
+		    height: auto;
+		    filter: drop-shadow(0 4px 10px rgba(0,0,0,0.2));
+		}
+
+/* tema kotak logo */
+
+		.halamansatu .page2 {
+		    width: 55%;
+		    background-color: #ffffff;
+		    padding: 40px 50px;
+		    border-radius: 25px;
+		    box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+		    border-left: 10px solid #6a98af; 
+		}
+
+		.page2 h1 {
+		    font-family: Segoe UI Black;
+		    color: #6a98af;
+		    margin-bottom: 25px;
+		    font-size: 28px;
+		}
+
+/* arti logo */
+
+		.makna-logo {
+		    list-style: none;
+		    padding: 0;
+		    margin: 0;
+		}
+
+		.makna-logo li {
+		    background: #f4fbff;
+		    padding: 15px 20px;
+		    border-radius: 15px;
+		    margin-bottom: 15px;
+		    font-family: Segoe UI Black;
+		    font-size: 16px;
+		    line-height: 1.5;
+		    border-left: 5px solid #6a98af;
+		    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+		}
+
+		.makna-logo li strong {
+		    color: #5087a3;
+		    font-size: 18px;
+		}
+
+/* ======== VISI MISI ======== */
+	/* kotak utama */
+.halaman-visimisi {
+    display: flex;
+    font-family: Segoe UI Black;
+    justify-content: space-between;
+    align-items: flex-start;
+    background-color: whitesmoke;
+    padding: 50px 80px;
+    gap: 40px;
+}
+
+.box-gambar {
+    width: 30%;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-left: 5px solid #6a98af;
+    border-bottom: 5px solid #6a98af;
+}
+
+.box-gambar img {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+}
+
+
+/* Kotak visi */
+.halaman-visimisi .visi {
+    width: 50%;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: justify;
+    border-left: 5px solid #6a98af;
+    border-bottom: 5px solid #6a98af;
+}
+
+/* Kotak misi */
+.halaman-visimisi .misi {
+    width: 50%;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: justify;
+    border-left: 5px solid #6a98af;
+    border-bottom: 5px solid #6a98af;
+}
+
+.halaman-visimisi h1 {
+    font-family: Segoe UI Black;
+    color: #6a98af;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Paragraf visi */
+.halaman-visimisi p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Daftar misi */
+.halaman-visimisi ul {
+    padding-left: 18px;
+}
+
+.halaman-visimisi ul li {
+    font-size: 18px;
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+/*======== COPYRIGHT =======*/
+.footer {
+    text-align: center;
+    font-size: 14px;
+    color: #6a98af;
+    padding: 20px 0;
+    margin-top: 40px;
+    font-family: Segoe UI, sans-serif;
+}
+
+
+	
